@@ -1,0 +1,18 @@
+# YOLOv8 Instance Segmentation Pipeline
+# Python 3.8+
+
+# Core dependencies
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=9.0.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Optional for visualization
+matplotlib>=3.7.0
+
+# PyTorch (will be installed automatically by ultralytics)
+# torch>=2.0.0
+# torchvision>=0.15.0
